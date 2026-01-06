@@ -183,9 +183,6 @@ footer{
   <nav id="navMenu">
     <a href="index.php" onclick="closeMenu()">Home</a>
     <a href="ecommerce.php" onclick="closeMenu()">Shop</a>
-    <a href="cart.php" onclick="closeMenu()">Cart</a>
-    <a href="add_product.php" onclick="closeMenu()">Add Product</a>
-    <a href="contact.php" onclick="closeMenu()">Contact</a>
   </nav>
 </header>
 
